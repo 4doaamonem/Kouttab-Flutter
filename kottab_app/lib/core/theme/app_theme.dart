@@ -36,11 +36,21 @@ class AppTheme {
         fontSize: 14,
         fontWeight: FontWeight.w500
       ),
+      labelLarge: GoogleFonts.tajawal(
+        color: AppColors.darkGreenColor,
+        fontSize: 14,
+        fontWeight: FontWeight.w700
+      ),
       labelMedium: GoogleFonts.tajawal(
         color: AppColors.goldenColor,
         fontSize: 14,
         fontWeight: FontWeight.w500
-      )
+      ),
+      labelSmall: GoogleFonts.tajawal(
+        color: AppColors.darkGreyTextColor,
+        fontSize: 12,
+        fontWeight: FontWeight.w500
+      ),
     ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(

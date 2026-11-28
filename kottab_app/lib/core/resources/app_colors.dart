@@ -12,4 +12,5 @@ abstract class AppColors{
   static const Color redColor=Color(0XFFB00020);
   static const Color textFieldBorderColor=Color(0XFFDDD8CA);
   static const Color goldenColor=Color(0XFFC6A15B);
+  static const Color emailBadgeColor=Color(0XFFEDE2CC);
 }
